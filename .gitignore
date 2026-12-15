@@ -1,5 +1,4 @@
 node_modules/
-.env
 .auth/
 .features-gen/
 test-results/
@@ -13,3 +12,4 @@ k6-results/
 .DS_Store
 .gitignore
 branch_structure.json
+config.bat
